@@ -5,7 +5,7 @@ Flat Rate Shipping per Country adds a shipping method to Magento 2 that charges 
 This repository holds the documentation and screenshots only. The extension is a commercial product from M-Connect Media and its code is not published here.
 
 - Product page: https://www.mconnectmedia.com/flat-rate-shipping-per-country-magento-2.html
-- User guide blog post: the link goes here once the post is published.
+- User guide blog post: https://www.mconnectmedia.com/blog/magento-2-flat-rate-shipping-per-country/
 - Package name: `mconnectsolutions/shippingperproductcountries`
 - Module name: `Mconnect_CountryShipping`
 - Current version: 2.4.9
